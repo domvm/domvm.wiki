@@ -55,7 +55,7 @@
 	myModel.age = 42;
 	vm.redraw();
 	```
-3.	**Model-Integrated View Binding**
+3.	**Model-Integrated Binding**
 
 	Building on the concepts above, you can choose to create a constructor-based model that incorporates a view-model binding.
 	
