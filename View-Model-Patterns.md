@@ -15,7 +15,7 @@
 				["em", age],
 			]];
 		};
-	};
+	}
 	
 	// init the 'view model' (vm) and render it to DOM
 	var vm = domvm(MyView).mount(document.body);
