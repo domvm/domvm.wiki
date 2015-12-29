@@ -7,7 +7,7 @@
 	var name = "Jack";
 	var age = 33;
 
-	// a view that returns a template-generating `render()`
+	// the view constructor
 	function MyView() {				// view closure
 		return function() {				// render()
 			return ["div", [				// template
