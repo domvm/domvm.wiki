@@ -10,10 +10,10 @@
 	// view constructor
 	function MyView() {				// view closure
 		return function() {				// render()
-			return ["div", [				// template
+			return ["div",					// template
 				["strong", name],
 				["em", age],
-			]];
+			];
 		};
 	}
 	
@@ -40,10 +40,10 @@
 	function MyView(vm, model) {								// passed-in model lands here
 		return {
 			render: function() {
-				return ["div", [
+				return ["div",
 					["strong", model.name],
 					["em", model.age],
-				]];
+				];
 			}
 		}
 	}
@@ -71,10 +71,10 @@
 		person.vm = vm;							// export the vm, so we can call <person>.vm.redraw() externally
 		return {
 			render: function() {
-				return ["div", [
+				return ["div",
 					["strong", person.name],
 					["em", person.age],
-				]];
+				];
 			}
 		}
 	}
@@ -99,10 +99,10 @@
 			vm0 = vm;
 			return {
 				render: function() {
-					return ["div", [
+					return ["div",
 						["strong", name],
 						["em", age],
-					]];
+					];
 				}
 			}
 		}
